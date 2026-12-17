@@ -31,12 +31,12 @@ margin: auto;
 
 
 
-/*LOGIN PAGE CSS*/
+
 .container{
 
 width: 360px;
 height: 600px;
-background: url("../img/login-bg.png");
+background: url("login-bg.png");
 background-repeat: no-repeat;
 position: absolute;
 top:50%;
@@ -145,11 +145,11 @@ opacity: 1;
   padding: 15px;
   border-radius: 10px;
 
-/*ended here */
+
 }
 
 
-/* css for modal */
+
 
 .modal{
   background-color: white;
@@ -178,12 +178,13 @@ opacity: 1;
   width:60px;
   height:100%;
   background-color: #F98F39;
-  background-image:url("../img/menu.png");
+  background-image:url("menu.png");
   background-repeat: no-repeat;
   background-size: 40%;
   background-position: center;
   cursor: pointer;
   transition-duration: .25s;
+  transform: rotate(90deg);
 
 
 }
@@ -241,7 +242,7 @@ background-size: 50%;
 .nav-sidebar ul {
 padding-top: 15px;
 overflow: hidden;
-visibility: hidden;
+
 }
 
 .nav-sidebar ul li{
